@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Big Tree Gurgaon | Garden Cafe, Cabanas & Multi-Cuisine Dining</title>
+  <meta name="description" content="The Big Tree Gurgaon at Pillar 174, Golf Course Road, Sector 53, Gurugram. Lush open-air dining, fairy-lit cabanas, live music, North Indian, Continental, wood-fired pizzas, biryani & cocktails." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Sticky Transparent-to-Solid Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="mobile-left">
+        <button class="hamburger-btn" id="openDrawer" aria-label="Open Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav class="nav-group" aria-label="Primary Left Navigation">
+        <a href="#menus" class="nav-link">Menus</a>
+        <a href="#experiences" class="nav-link">Cabanas &amp; Celebrations</a>
+        <a href="#location" class="nav-link">Location</a>
+      </nav>
+
+      <a href="#" class="brand-logo" aria-label="The Big Tree Gurgaon Home">
+        <span class="brand-logo-title">The Big Tree</span>
+        <span class="brand-logo-sub">Gurgaon</span>
+      </a>
+
+      <div class="nav-group right">
+        <a href="#about" class="nav-link">Our Story</a>
+        <a href="#vip-club" class="nav-link">Birthday Perks</a>
+        <button class="btn btn-gold header-cta" data-open-booking>Book a Table</button>
+      </div>
+
+      <div class="mobile-right">
+        <button class="btn btn-gold header-cta" data-open-booking>Book</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="brand-logo-title" style="color:#fff;">The Big Tree</span>
+      <button class="drawer-close" id="closeDrawer" aria-label="Close Menu">&times;</button>
+    </div>
+    <nav class="drawer-links">
+      <a href="#menus" class="drawer-link">Signature Menus</a>
+      <a href="#experiences" class="drawer-link">Private Cabanas</a>
+      <a href="#about" class="drawer-link">Garden Philosophy</a>
+      <a href="#location" class="drawer-link">Golf Course Road</a>
+      <a href="#vip-club" class="drawer-link">Birthday Treat Club</a>
+    </nav>
+    <div>
+      <button class="btn btn-gold" style="width:100%;" data-open-booking>Reserve Your Cabana</button>
+      <p style="font-size:0.8rem; color:rgba(255,255,255,0.65); margin-top:14px; text-align:center;">
+        Pillar 174, Golf Course Rd, Sector 53, Gurugram &bull; Open 1 PM &ndash; 1 AM
+      </p>
+    </div>
+  </aside>
+
+  <!-- 1. Full-Bleed Hero (Verified The Big Tree Gurgaon Outdoor Seating) -->
+  <section class="hero">
+    <img
+      src="https://thebigtree.co.in/cdn/shop/files/1_f9ac6434-7b4d-4847-8482-e2d8f861d90f.jpg?v=1736593481&width=2000"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=85';"
+      alt="Fairy-lit outdoor garden dining and lush canopy at The Big Tree Gurgaon"
+      class="hero-bg"
+    />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="eyebrow hero-stagger">Pillar 174 &bull; Golf Course Road, Gurugram</span>
+      <h1 class="hero-title hero-stagger">Dine Beneath the Canopy of Warm Lights</h1>
+      <p class="hero-subtitle hero-stagger">
+        A lush open-air garden sanctuary crafted for romantic cabana evenings, live acoustic nights, and multi-cuisine feasts in the heart of Sector 53.
+      </p>
+      <div class="hero-actions hero-stagger">
+        <button class="btn btn-gold" data-open-booking>Book a Table</button>
+        <a href="#menus" class="btn btn-outline-light">Explore Our Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee Ticker -->
+  <div class="marquee-bar" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="marquee-dot"></span>Live Acoustic Music Every Evening</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Fairy-Lit Private Garden Cabanas</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>North Indian &bull; Wood-Fired Pizzas &bull; Continental &bull; Cocktails</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Pet-Friendly Lush Open-Air Seating</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Bespoke Birthday &amp; Anniversary Decor Setups</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Open Daily 1:00 PM &ndash; 1:00 AM &bull; Opp. Rapid Metro Pillar 174</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Live Acoustic Music Every Evening</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Fairy-Lit Private Garden Cabanas</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>North Indian &bull; Wood-Fired Pizzas &bull; Continental &bull; Cocktails</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Pet-Friendly Lush Open-Air Seating</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Bespoke Birthday &amp; Anniversary Decor Setups</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Open Daily 1:00 PM &ndash; 1:00 AM &bull; Opp. Rapid Metro Pillar 174</div>
+    </div>
+  </div>
+
+  <!-- 2. Editorial Intro Split (Real Venue Ambiance & Platter Photos) -->
+  <section class="section-pad" id="about">
+    <div class="container">
+      <div class="split-grid">
+        <div class="editorial-copy reveal">
+          <span class="eyebrow">An Urban Oasis on Golf Course Road</span>
+          <h2 class="section-title">Experience Nature, Flavor &amp; Warm Hospitality</h2>
+          <p>
+            Tucked beside Rapid Metro Pillar 174 in Sector 53, <strong>The Big Tree Gurgaon</strong> blends the serenity of a botanical garden courtyard with the lively energy of Gurugram&rsquo;s favorite evening hangout.
+          </p>
+          <p>
+            Whether you are sharing wood-fired pizzas and craft cocktails under twinkling fairy lights, celebrating a milestone inside a private decorated cabana, or bringing your pet along for a sunlit afternoon meal, every detail is designed for effortless gatherings.
+          </p>
+          <div class="feature-pills">
+            <span class="feature-pill">Lush Garden Courtyard</span>
+            <span class="feature-pill">Private Decorated Cabanas</span>
+            <span class="feature-pill">Live Music Nights</span>
+            <span class="feature-pill">Pet-Friendly Outdoors</span>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:14px;">
+            <button class="btn btn-primary" data-open-booking>Reserve a Cabana</button>
+            <a href="#experiences" class="btn btn-outline-dark">View Celebrations</a>
+          </div>
+        </div>
+
+        <div class="collage-wrapper reveal">
+          <div class="collage-main">
+            <img
+              src="https://thebigtree.co.in/cdn/shop/files/2_e1961653-381c-42e3-82c5-672947f7510b.jpg?v=1736593481&width=1200"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85';"
+              alt="Evening outdoor ambiance and glowing lights at The Big Tree Cafe Gurgaon"
+            />
+          </div>
+          <div class="collage-float">
+            <img
+              src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_800/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2024/8/23/9965456d-4088-461b-82d7-5c8122f4b180_image264015a78666a41b4bc42b98b44c9c33d.JPG"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=700&q=85';"
+              alt="Signature food and drinks served at The Big Tree Gurgaon"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Multi-Cuisine Menu Spotlight -->
+  <section class="section-pad menu-section" id="menus">
+    <div class="container">
+      <div class="section-header-center reveal">
+        <span class="eyebrow">Food &amp; Drink</span>
+        <h2 class="section-title">Our Curated Multi-Cuisine Menu</h2>
+        <p class="section-lead">
+          From charcoal-kissed North Indian kebabs and fragrant biryani to artisanal wood-fired pizzas, wok-tossed Indo-Chinese favorites, beverages, alcoholic drinks, and indulgent desserts.
+        </p>
+      </div>
+
+      <div class="menu-tabs reveal" role="tablist" aria-label="Cuisine Categories">
+        <button class="menu-tab active" data-filter="all">All Signatures</button>
+        <button class="menu-tab" data-filter="north-indian">North Indian &amp; Biryani</button>
+        <button class="menu-tab" data-filter="pizza-continental">Pizza &amp; Continental</button>
+        <button class="menu-tab" data-filter="indo-chinese">Indo-Chinese</button>
+        <button class="menu-tab" data-filter="drinks-desserts">Drinks &amp; Desserts</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="dish-card reveal" data-category="north-indian">
+          <div class="dish-img-wrap">
+            <span class="dish-badge">Chef&rsquo;s Signature</span>
+            <img
+              src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_800/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2024/8/23/9965456d-4088-461b-82d7-5c8122f4b180_image264015a78666a41b4bc42b98b44c9c33d.JPG"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80';"
+              alt="Royal Dum Biryani and Kebab Platter at The Big Tree Gurgaon"
+            />
+          </div>
+          <div class="dish-body">
+            <div>
+              <div class="dish-top">
+                <h3 class="dish-title">Awadhi Subz &amp; Murgh Dum Biryani</h3>
+                <span class="dish-price">&#8377;549</span>
+              </div>
+              <p class="dish-desc">Aged saffron basmati slow-sealed with caramelized onions, mint, and aromatic whole spices, served with burani raita.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card reveal" data-category="pizza-continental">
+          <div class="dish-img-wrap">
+            <span class="dish-badge">Wood-Fired</span>
+            <img
+              src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_800/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2024/8/23/c18d78e0-b847-4475-b28f-0e18c34c703d_image14f855c9c87194f029f1a68c152e819a7.JPG"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80';"
+              alt="Wood-Fired Artisanal Pizza at The Big Tree Cafe Gurgaon"
+            />
+          </div>
+          <div class="dish-body">
+            <div>
+              <div class="dish-top">
+                <h3 class="dish-title">Truffle Mushroom &amp; Burrata Pizza</h3>
+                <span class="dish-price">&#8377;479</span>
+              </div>
+              <p class="dish-desc">Hand-stretched thin crust topped with roasted forest mushrooms, rich tomato sauce, fresh greens, and truffle oil.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card reveal" data-category="north-indian">
+          <div class="dish-img-wrap">
+            <span class="dish-badge">Tandoor Classic</span>
+            <img
+              src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_800/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2024/8/23/2a628d57-09b3-404a-a18b-44472c86182c_image1038068482f1b4d8c8044e6945b012a5d.JPG"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80';"
+              alt="Charcoal Tandoori Platter at The Big Tree Gurgaon"
+            />
+          </div>
+          <div class="dish-body">
+            <div>
+              <div class="dish-top">
+                <h3 class="dish-title">The Big Tree Tandoori Platter</h3>
+                <span class="dish-price">&#8377;699</span>
+              </div>
+              <p class="dish-desc">Sharing platter of Pahadi tangri kebab, tandoori soya chaap, malai paneer tikka, and house mint chutney.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card reveal" data-category="indo-chinese">
+          <div class="dish-img-wrap">
+            <span class="dish-badge">Wok Favorite</span>
+            <img
+              src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80"
+              alt="Crispy Chilli Lotus Stem and Wok Noodles"
+            />
+          </div>
+          <div class="dish-body">
+            <div>
+              <div class="dish-top">
+                <h3 class="dish-title">Five-Spice Crispy Lotus &amp; Wok Bowls</h3>
+                <span class="dish-price">&#8377;399</span>
+              </div>
+              <p class="dish-desc">Wok-tossed honey chilli lotus stem paired with smoky garlic hakka noodles, dumplings, and chili soy glaze.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card reveal" data-category="drinks-desserts">
+          <div class="dish-img-wrap">
+            <span class="dish-badge">Bar &amp; Beverages</span>
+            <img
+              src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=800&q=80"
+              alt="Canopy Elderflower and Smoked Berry Cocktail"
+            />
+          </div>
+          <div class="dish-body">
+            <div>
+              <div class="dish-top">
+                <h3 class="dish-title">Canopy Elderflower &amp; Craft Bar</h3>
+                <span class="dish-price">&#8377;449</span>
+              </div>
+              <p class="dish-desc">Signature cocktails, premium spirits, artisan mocktails, and cold brews crafted for sunlit afternoons and starlit nights.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card reveal" data-category="drinks-desserts">
+          <div class="dish-img-wrap">
+            <span class="dish-badge">Dessert</span>
+            <img
+              src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80"
+              alt="Sea Salt Dark Chocolate Fudge Dessert"
+            />
+          </div>
+          <div class="dish-body">
+            <div>
+              <div class="dish-top">
+                <h3 class="dish-title">Sea Salt Dark Chocolate Skillet</h3>
+                <span class="dish-price">&#8377;329</span>
+              </div>
+              <p class="dish-desc">Warm dark chocolate fudge brownie drizzled with salted caramel and served with vanilla bean gelato.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center;" class="reveal">
+        <button class="btn btn-primary" data-open-booking>Reserve a Table &amp; Explore Full Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Cabanas & Celebrations (Verified Private Cabana & Celebration Photos) -->
+  <section class="section-pad cabana-section" id="experiences">
+    <div class="container">
+      <div class="section-header-center reveal">
+        <span class="eyebrow">Curated Experiences</span>
+        <h2 class="section-title">Private Cabanas &amp; Unforgettable Celebrations</h2>
+        <p class="section-lead">
+          From intimate candlelight proposals under draped canopy cabanas to lively birthday soir&eacute;es and weekend live music sessions.
+        </p>
+      </div>
+
+      <div class="experiences-grid">
+        <article class="exp-card reveal">
+          <img
+            src="https://thebigtree.co.in/cdn/shop/files/Crazy_In_Love_-_Gurugram.jpg?v=1736593845&width=1000"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80';"
+            alt="Romantic Private Cabana Decor at The Big Tree Gurgaon"
+          />
+          <div class="exp-content">
+            <span class="exp-tag">Dates &amp; Proposals</span>
+            <h3 class="exp-title">Fairy-Lit Private Cabanas</h3>
+            <p class="exp-text">Draped garden cabanas adorned with petals, warm lights, and attentive service for romantic evenings.</p>
+            <button class="btn btn-gold" style="padding:11px 22px; font-size:0.76rem;" data-open-booking>Book Cabana Setup</button>
+          </div>
+        </article>
+
+        <article class="exp-card reveal">
+          <img
+            src="https://thebigtree.co.in/cdn/shop/files/Decorated_Cage_-_Gurugram.jpg?v=1736593845&width=1000"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80';"
+            alt="Birthday and Anniversary Celebration Setup at The Big Tree Gurgaon"
+          />
+          <div class="exp-content">
+            <span class="exp-tag">Milestones &amp; Gatherings</span>
+            <h3 class="exp-title">Birthdays &amp; Anniversaries</h3>
+            <p class="exp-text">Bespoke celebration themes, custom setups, and curated group menus for birthdays, anniversaries, and parties.</p>
+            <button class="btn btn-gold" style="padding:11px 22px; font-size:0.76rem;" data-open-booking>Plan Celebration</button>
+          </div>
+        </article>
+
+        <article class="exp-card reveal">
+          <img
+            src="https://thebigtree.co.in/cdn/shop/files/3_c3435d28-e4c1-4431-9e1d-0993e37c2010.jpg?v=1736593481&width=1000"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80';"
+            alt="Live Music Evenings under the Stars at The Big Tree Gurgaon"
+          />
+          <div class="exp-content">
+            <span class="exp-tag">Every Evening</span>
+            <h3 class="exp-title">Live Music Under the Stars</h3>
+            <p class="exp-text">Unwind with soulful live acoustic, Sufi, and contemporary sets while dining in the open air.</p>
+            <button class="btn btn-gold" style="padding:11px 22px; font-size:0.76rem;" data-open-booking>Reserve Evening Table</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Location & Visit (Verified Sector 53 Courtyard Photo) -->
+  <section class="section-pad" id="location">
+    <div class="container">
+      <div class="section-header-center reveal">
+        <span class="eyebrow">Visit Us in Gurugram</span>
+        <h2 class="section-title">Find Your Sanctuary on Golf Course Road</h2>
+      </div>
+
+      <div class="location-card reveal">
+        <div class="location-info">
+          <span class="eyebrow">Flagship Garden Cafe</span>
+          <h3 class="serif" style="font-size:2.3rem; margin-bottom:12px;">The Big Tree Gurgaon</h3>
+          <p style="color:var(--text-muted);">
+            Located right opposite Rapid Metro Pillar 174 in Sector 53, offering easy access across Golf Course Road and Gurugram.
+          </p>
+
+          <ul class="info-list">
+            <li>
+              <span class="info-icon">&#128205;</span>
+              <span><strong>Address:</strong> Pillar 174, Golf Course Road, opposite Rapid Metro, Suncity, Sector 53, Gurugram, Haryana 122011, India</span>
+            </li>
+            <li>
+              <span class="info-icon">&#128338;</span>
+              <span><strong>Opening Hours:</strong> Monday &ndash; Sunday, 1:00 PM &ndash; 1:00 AM (Live Music in the Evening)</span>
+            </li>
+            <li>
+              <span class="info-icon">&#128222;</span>
+              <span><strong>Reservations &amp; Events:</strong> <a href="tel:+918183959595" style="color:var(--brand-emerald); font-weight:600;">+91 81839 59595</a></span>
+            </li>
+            <li>
+              <span class="info-icon">&#128062;</span>
+              <span><strong>Highlights:</strong> Outdoor Garden Seating, Private Cabanas, Full Bar, Pet-Friendly Courtyard</span>
+            </li>
+          </ul>
+
+          <div style="display:flex; flex-wrap:wrap; gap:14px;">
+            <button class="btn btn-primary" data-open-booking>Book a Table Now</button>
+            <a href="https://maps.google.com/?q=The+Big+Tree+Gurgaon+Pillar+174+Golf+Course+Road+Sector+53" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+              Get Directions
+            </a>
+          </div>
+        </div>
+
+        <div class="location-media">
+          <img
+            src="https://thebigtree.co.in/cdn/shop/files/4_09270065-8d2e-4f9c-b2e2-7100c9f9e18b.jpg?v=1736593481&width=1200"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=85';"
+            alt="Outdoor courtyard and evening dining tables at The Big Tree Cafe Sector 53 Gurgaon"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. VIP Birthday & Insider Club -->
+  <section class="vip-section" id="vip-club">
+    <div class="container">
+      <div class="vip-grid">
+        <div class="reveal">
+          <span class="eyebrow">The Big Tree Insider Club</span>
+          <h2 class="section-title" style="color:#FFFFFF;">Get a Complimentary Birthday Treat From Us</h2>
+          <p style="color:rgba(255,255,255,0.85); font-size:1.05rem;">
+            Join our garden circle for a special birthday dessert treat, priority cabana reservations, and live music event updates.
+          </p>
+        </div>
+
+        <form class="vip-form reveal" id="vipForm">
+          <input type="text" class="form-input" placeholder="First Name *" required aria-label="First Name" />
+          <input type="text" class="form-input" placeholder="Last Name *" required aria-label="Last Name" />
+          <input type="email" class="form-input" placeholder="Email Address *" required aria-label="Email Address" />
+          <input type="date" class="form-input" aria-label="Date of Birth" title="Date of Birth for Birthday Treat" />
+          <select class="form-input full-span" aria-label="Preferred Experience">
+            <option value="cabana">Preferred Experience: Romantic Cabana Dining</option>
+            <option value="celebration">Birthday / Anniversary Celebration</option>
+            <option value="live-music">Weekend Live Music &amp; Cocktails</option>
+            <option value="family">Family &amp; Pet-Friendly Garden Dining</option>
+          </select>
+          <button type="submit" class="btn btn-gold full-span">Join &amp; Claim Birthday Perk</button>
+          <p id="vipSuccess" class="full-span" style="display:none; color:#FDE68A; font-weight:600; font-size:0.92rem; margin-top:4px;">
+            Welcome to The Big Tree Insider Club! Check your inbox for your birthday treat voucher.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Multi-Column Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="align-items:flex-start; text-align:left; margin-bottom:16px;">
+            <span class="brand-logo-title" style="color:#FFFFFF;">The Big Tree</span>
+            <span class="brand-logo-sub">Gurgaon</span>
+          </div>
+          <p style="max-width:34ch; line-height:1.65; margin-bottom:16px;">
+            Pillar 174, Golf Course Road, opposite Rapid Metro, Suncity, Sector 53, Gurugram, Haryana 122011.
+          </p>
+          <p style="color:#FFFFFF; font-weight:600;">Open Daily: 1:00 PM &ndash; 1:00 AM</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Dine</h4>
+          <ul class="footer-links">
+            <li><a href="#menus">Multi-Cuisine Menu</a></li>
+            <li><a href="#menus">Wood-Fired Pizzas</a></li>
+            <li><a href="#menus">North Indian &amp; Biryani</a></li>
+            <li><a href="#menus">Beverages, Drinks &amp; Desserts</a></li>
+            <li><a href="#" data-open-booking>Book a Table</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Celebrate</h4>
+          <ul class="footer-links">
+            <li><a href="#experiences">Private Decorated Cabanas</a></li>
+            <li><a href="#experiences">Birthday Celebrations</a></li>
+            <li><a href="#experiences">Anniversaries &amp; Dates</a></li>
+            <li><a href="#experiences">Live Music Evenings</a></li>
+            <li><a href="#vip-club">Birthday Free Treat</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit &amp; Help</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Our Garden Story</a></li>
+            <li><a href="#location">Directions (Rapid Metro Pillar 174)</a></li>
+            <li><a href="tel:+918183959595">Call: +91 81839 59595</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 The Big Tree Gurgaon. All rights reserved.</span>
+        <span>Sector 53, Golf Course Road, Gurugram</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reservation Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" aria-label="Close Reservation Dialog">&times;</button>
+      <span class="eyebrow">Instant Table &amp; Cabana Request</span>
+      <h3 id="modalTitle" class="serif" style="font-size:2.2rem;">Reserve Your Experience</h3>
+      <p style="font-size:0.92rem; color:var(--text-muted); margin-top:6px;">
+        The Big Tree Gurgaon &bull; Pillar 174, Golf Course Road, Sector 53
+      </p>
+
+      <form class="modal-form" id="bookingForm">
+        <input type="text" class="modal-input" placeholder="Full Name *" required />
+        <input type="tel" class="modal-input" placeholder="Phone / WhatsApp *" required />
+        <input type="date" class="modal-input" id="bookingDate" required />
+        <select class="modal-input" required>
+          <option value="">Select Time *</option>
+          <option>1:30 PM (Garden Lunch)</option>
+          <option>4:30 PM (Evening Bites &amp; Coffee)</option>
+          <option>7:30 PM (Live Music &amp; Dinner)</option>
+          <option>9:30 PM (Late Evening Cabana)</option>
+        </select>
+        <select class="modal-input" required>
+          <option value="2">2 Guests</option>
+          <option value="4" selected>4 Guests</option>
+          <option value="6">6 Guests</option>
+          <option value="8+">8+ Group / Party</option>
+        </select>
+        <select class="modal-input" required>
+          <option value="garden">Outdoor Garden Table</option>
+          <option value="cabana">Fairy-Lit Private Cabana</option>
+          <option value="celebration">Birthday / Anniversary Setup</option>
+        </select>
+        <button type="submit" class="btn btn-primary full" style="margin-top:6px;">Confirm Reservation Request</button>
+      </form>
+
+      <div id="bookingConfirmation" style="display:none; text-align:center; padding:24px 0 8px;">
+        <h4 class="serif" style="font-size:1.85rem; color:var(--brand-emerald); margin-bottom:8px;">We Look Forward to Hosting You!</h4>
+        <p style="font-size:0.95rem; color:var(--text-muted);">
+          Your reservation request at <strong>The Big Tree Gurgaon</strong> has been received. Our team will confirm your table or cabana shortly.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>
